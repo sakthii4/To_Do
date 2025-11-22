@@ -1,0 +1,160 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #f2f6fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CLOCK */
+.clock {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #4b8bff;
+}
+
+/* CONTAINER */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* INPUT SECTION */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+input:focus {
+    border-color: #4b8bff;
+    box-shadow: 0 0 4px rgba(75, 139, 255, 0.3);
+}
+
+/* BUTTONS */
+button {
+    background: #4b8bff;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #2f6fe6;
+}
+
+#updateBtn {
+    background: #ffaa2b;
+}
+
+#updateBtn:hover {
+    background: #e29524;
+}
+
+/* TODO LIST */
+.result {
+    margin-top: 25px;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+li {
+    background: #f7f9fc;
+    padding: 14px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-left: 4px solid #4b8bff;
+    transition: 0.2s ease;
+}
+
+li:hover {
+    background: #eef4ff;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.text {
+    font-size: 16px;
+}
+
+.timestamp {
+    font-size: 12px;
+    color: #555;
+    margin-top: 3px;
+}
+
+.right {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.E, .C {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.E {
+    background: #ffaa2b;
+}
+
+.C {
+    background: #ff5252;
+}
+
+.E:hover {
+    background: #e29524;
+}
+
+.C:hover {
+    background: #e44343;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 350px) {
+    button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+    input {
+        font-size: 14px;
+    }
+}
